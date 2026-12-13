@@ -1,0 +1,269 @@
+{
+  "products": [
+    {
+      "id": "tailored-blazer",
+      "category": "men",
+      "img": "/men/blazer.jpg",
+      "alt": "Blazer",
+      "title": "Tailored Blazer",
+      "price": 2199
+    },
+    {
+      "id": "formal-shirt",
+      "category": "men",
+      "img": "/men/formal shirt.jpg",
+      "alt": "Formal shirt",
+      "title": "Formal Shirt",
+      "price": 1099
+    },
+    {
+      "id": "slim-chinos",
+      "category": "men",
+      "img": "/men/chinos.jpg",
+      "alt": "Chinos",
+      "title": "Slim Chinos",
+      "price": 1299
+    },
+    {
+      "id": "everyday-tee",
+      "category": "men",
+      "img": "/men/tshirt.jpg",
+      "alt": "T-shirt",
+      "title": "Everyday Tee",
+      "price": 699
+    },
+    {
+      "id": "bomber-jacket",
+      "category": "men",
+      "img": "/men/jacket.jpg",
+      "alt": "Bomber jacket",
+      "title": "Bomber Jacket",
+      "price": 2599
+    },
+    {
+      "id": "straight-denim",
+      "category": "men",
+      "img": "/men/denim.jpg",
+      "alt": "Denim jeans",
+      "title": "Straight Denim",
+      "price": 1499
+    },
+    {
+      "id": "leather-loafers",
+      "category": "men",
+      "img": "/men/loafers.jpg",
+      "alt": "Loafers",
+      "title": "Leather Loafers",
+      "price": 1899
+    },
+    {
+      "id": "wool-sweater",
+      "category": "men",
+      "img": "/men/sweater.jpg",
+      "alt": "Sweater",
+      "title": "Wool Sweater",
+      "price": 1699
+    },
+    {
+      "id": "evening-dress",
+      "category": "women",
+      "img": "/women/evening dress.jpg",
+      "alt": "Evening dress",
+      "title": "Evening Dress",
+      "price": 2499
+    },
+    {
+      "id": "silk-blouse",
+      "category": "women",
+      "img": "/women/blouse.jpg",
+      "alt": "Silk blouse",
+      "title": "Silk Blouse",
+      "price": 1399
+    },
+    {
+      "id": "pleated-skirt",
+      "category": "women",
+      "img": "/women/skirt.jpg",
+      "alt": "Pleated skirt",
+      "title": "Pleated Skirt",
+      "price": 1199
+    },
+    {
+      "id": "wool-coat",
+      "category": "women",
+      "img": "/women/coat.jpg",
+      "alt": "Wool coat",
+      "title": "Wool Coat",
+      "price": 2999
+    },
+    {
+      "id": "tailored-jumpsuit",
+      "category": "women",
+      "img": "/women/jumpsuit.jpg",
+      "alt": "Jumpsuit",
+      "title": "Tailored Jumpsuit",
+      "price": 1899
+    },
+    {
+      "id": "top",
+      "category": "women",
+      "img": "/women/top.jpg",
+      "alt": "Wrap top",
+      "title": "Top",
+      "cartName": "Wrap Top",
+      "price": 999
+    },
+    {
+      "id": "statement-heels",
+      "category": "women",
+      "img": "/women/heels.jpg",
+      "alt": "Heels",
+      "title": "Statement Heels",
+      "price": 1699
+    },
+    {
+      "id": "denim",
+      "category": "women",
+      "img": "/women/denim.jpg",
+      "alt": "Denim",
+      "title": "Denim",
+      "price": 3499
+    },
+    {
+      "id": "classic-watch",
+      "category": "accessories",
+      "img": "/acc/watch.jpg",
+      "alt": "Classic watch",
+      "title": "Classic Watch",
+      "price": 2999
+    },
+    {
+      "id": "leather-handbag",
+      "category": "accessories",
+      "img": "/acc/bag.jpg",
+      "alt": "Leather bag",
+      "title": "Leather Handbag",
+      "price": 2199
+    },
+    {
+      "id": "leather-belt",
+      "category": "accessories",
+      "img": "/acc/belt.jpg",
+      "alt": "Leather belt",
+      "title": "Leather Belt",
+      "price": 799
+    },
+    {
+      "id": "retro-sunglasses",
+      "category": "accessories",
+      "img": "/acc/sunglasses.jpg",
+      "alt": "Sunglasses",
+      "title": "Retro Sunglasses",
+      "price": 999
+    },
+    {
+      "id": "statement-earrings",
+      "category": "accessories",
+      "img": "/acc/earrings.jpg",
+      "alt": "Earrings",
+      "title": "Statement Earrings",
+      "price": 599
+    },
+    {
+      "id": "silk-scarf",
+      "category": "accessories",
+      "img": "/acc/scarf.jpg",
+      "alt": "Silk scarf",
+      "title": "Silk Scarf",
+      "price": 899
+    },
+    {
+      "id": "signature-cap",
+      "category": "accessories",
+      "img": "/acc/cap.jpg",
+      "alt": "Signature cap",
+      "title": "Signature Cap",
+      "price": 699
+    },
+    {
+      "id": "layered-necklace",
+      "category": "accessories",
+      "img": "/acc/necklace.jpg",
+      "alt": "Layered necklace",
+      "title": "Layered Necklace",
+      "price": 1299
+    },
+    {
+      "id": "winter",
+      "category": "collections",
+      "img": "/winter.jpg",
+      "alt": "Winter collection",
+      "title": "Winter",
+      "cartName": "Winter Edit",
+      "price": 1999
+    },
+    {
+      "id": "summer",
+      "category": "collections",
+      "img": "/summer.jpg",
+      "alt": "Summer collection",
+      "title": "Summer",
+      "cartName": "Summer Edit",
+      "price": 1499
+    },
+    {
+      "id": "festive",
+      "category": "collections",
+      "img": "/acc/festive.png",
+      "alt": "Festive collection",
+      "title": "Festive",
+      "cartName": "Festive Edit",
+      "price": 2799
+    },
+    {
+      "id": "office",
+      "category": "collections",
+      "img": "/acc/office.jpg",
+      "alt": "Office collection",
+      "title": "Office",
+      "cartName": "Office Edit",
+      "price": 1799
+    },
+    {
+      "id": "wedding",
+      "category": "collections",
+      "img": "/acc/wedding.jpg",
+      "alt": "Wedding collection",
+      "title": "Wedding",
+      "cartName": "Wedding Edit",
+      "price": 3999
+    },
+    {
+      "id": "casual",
+      "category": "collections",
+      "img": "/acc/casuals.jpg",
+      "alt": "Casual collection",
+      "title": "Casual",
+      "cartName": "Casual Edit",
+      "price": 1099
+    },
+    {
+      "id": "athleisure",
+      "category": "collections",
+      "img": "/acc/athleisure.jpg",
+      "alt": "Athleisure collection",
+      "title": "Athleisure",
+      "cartName": "Athleisure Edit",
+      "price": 1299
+    },
+    {
+      "id": "limited-edition",
+      "category": "collections",
+      "img": "/acc/limited.jpg",
+      "alt": "Limited edition collection",
+      "title": "Limited Edition",
+      "price": 4499
+    }
+  ],
+  "reviews": []
+}

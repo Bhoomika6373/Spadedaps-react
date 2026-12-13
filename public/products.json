@@ -1,0 +1,18 @@
+[
+  {
+    "id": "tailored-blazer",
+    "category": "men",
+    "img": "/men/blazer.jpg",
+    "alt": "Blazer",
+    "title": "Tailored Blazer",
+    "price": 2199
+  },
+  {
+    "id": "formal-shirt",
+    "category": "men",
+    "img": "/men/formal shirt.jpg",
+    "alt": "Formal shirt",
+    "title": "Formal Shirt",
+    "price": 1099
+  }
+]

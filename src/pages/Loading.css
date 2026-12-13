@@ -1,0 +1,21 @@
+.loader-page {
+  --maroon-light: #5c1b26;
+  --gold: #c9a24b;
+  --cream: #f5ede1;
+  --gray: #b8afa5;
+  position: fixed; inset: 0; z-index: 9999;
+  background: #0d0d0d;
+  font-family: 'Poppins', Arial, sans-serif;
+  display: flex; align-items: center; justify-content: center; overflow: hidden;
+}
+.loader-wrap { text-align: center; }
+.loader-tiny { font-family: 'Parisienne', cursive; font-size: 1.2rem; color: var(--gold); display: block; margin-bottom: 2px; opacity: 0; animation: ldFadeIn .8s ease forwards .1s; }
+.loader-brand { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: clamp(2.2rem, 6vw, 3.2rem); letter-spacing: 2px; color: var(--cream); opacity: 0; animation: ldFadeIn .8s ease forwards .3s; }
+.loader-tagline { font-size: .68rem; letter-spacing: 4px; text-transform: uppercase; color: var(--gray); margin-top: 8px; opacity: 0; animation: ldFadeIn .8s ease forwards .5s; }
+.loader-bar-track { width: 240px; height: 2px; background: var(--maroon-light); margin: 46px auto 0; border-radius: 2px; overflow: hidden; opacity: 0; animation: ldFadeIn .8s ease forwards .7s; }
+.loader-bar-fill { height: 100%; width: 0; background: var(--gold); animation: ldFill 2.4s ease forwards .7s; }
+.loader-status { margin-top: 20px; font-size: .7rem; letter-spacing: 3px; text-transform: uppercase; color: var(--gray); opacity: 0; animation: ldFadeIn .8s ease forwards .9s; }
+.loader-status::after { content: ''; display: inline-block; animation: ldDots 1.4s steps(4, end) infinite; }
+@keyframes ldFadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes ldFill { from { width: 0; } to { width: 100%; } }
+@keyframes ldDots { 0% { content: ''; } 25% { content: '.'; } 50% { content: '..'; } 75% { content: '...'; } 100% { content: ''; } }
