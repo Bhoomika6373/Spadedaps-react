@@ -30,6 +30,7 @@ export default function Modals() {
             label="Login"
             fields={[
               ['name', 'text', 'Full Name'],
+              ['phone', 'tel', 'Phone Number'],
               ['password', 'password', 'Password']
             ]}
           />
@@ -56,6 +57,7 @@ export default function Modals() {
             label="Sign Up"
             fields={[
               ['name', 'text', 'Full Name'],
+              ['phone', 'tel', 'Phone Number'],
               ['email', 'email', 'Email Address'],
               ['password', 'password', 'Create Password'],
               ['confirmPassword', 'password', 'Confirm Password']
