@@ -9,6 +9,8 @@ import {
   useMemo
 } from 'react';
 
+import database from '../../db.json';
+
 const CART_KEY = 'spadedaps_cart';
 const CartContext = createContext(null);
 
@@ -20,6 +22,20 @@ function getItemKey(item) {
   ].join('-');
 }
 
+// Find a product's photo by id or name (also matches old names like "Tailored Blazer (M)")
+function findImage(item) {
+  const name = (item.name || '').replace(/\s*\([^)]*\)$/, '').toLowerCase();
+
+  const product = database.products.find(
+    (p) =>
+      p.id === item.id ||
+      p.title.toLowerCase() === name ||
+      p.cartName?.toLowerCase() === name
+  );
+
+  return product?.img || '';
+}
+
 function loadCart() {
   try {
     const saved = JSON.parse(localStorage.getItem(CART_KEY)) || [];
@@ -27,7 +43,7 @@ function loadCart() {
     return saved.map((item) => ({
       ...item,
       cartKey: item.cartKey || getItemKey(item),
-      image: item.image || item.img || '',
+      image: item.image || item.img || findImage(item),
       qty: Number(item.qty) || 1
     }));
   } catch {
@@ -54,7 +70,7 @@ export function CartProvider({ children }) {
       id: product.id || product.name,
       name: product.name,
       price: Number(product.price) || 0,
-      image: product.image || product.img || '',
+      image: product.image || product.img || findImage(product),
       size: product.size || '',
       color: product.color || '',
       qty: 1
