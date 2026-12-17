@@ -2,30 +2,32 @@ import { render, screen, fireEvent, cleanup } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import AuthForm from '../components/AuthForm.jsx';
 import { ProductsProvider, useProducts } from '../context/ProductsContext.jsx';
+import { api } from '../api/client.js';
 
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
+// 1. Submitting an empty login form shows an error
 test('shows validation errors', () => {
-  render(<AuthForm label="Sign In" fields={[['email', 'email', 'Email']]} />);
-  fireEvent.click(screen.getByText('Sign In'));
-  expect(screen.getByText('Email is required')).toBeTruthy();
+  const { container } = render(
+    <AuthForm label="Login" fields={[['phone', 'tel', 'Phone Number']]} />
+  );
+  fireEvent.submit(container.querySelector('form'));
+  expect(screen.getByText('Please complete all required fields.')).toBeTruthy();
 });
 
+// 2. Products from db.json are shared through ProductsContext
 function Probe() {
-  const { loading, error, data } = useProducts();
-  return <p>{loading ? 'loading' : error || data[0].title}</p>;
+  const { data } = useProducts();
+  return <p>{data[0].title}</p>;
 }
-const show = (response) => {
-  vi.stubGlobal('fetch', vi.fn().mockResolvedValue(response));
-  render(<ProductsProvider><Probe /></ProductsProvider>);
-};
 
-test('loads products from the API', async () => {
-  show({ ok: true, json: async () => [{ title: 'Blazer' }] });
-  expect(await screen.findByText('Blazer')).toBeTruthy();
+test('loads products from context', () => {
+  render(<ProductsProvider><Probe /></ProductsProvider>);
+  expect(screen.getByText('Tailored Blazer')).toBeTruthy();
 });
 
+// 3. The api() helper throws an error when the request fails
 test('reports API errors', async () => {
-  show({ ok: false, status: 500 });
-  expect(await screen.findByText('Request failed (500)')).toBeTruthy();
+  vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 500 }));
+  await expect(api('/reviews.json')).rejects.toThrow('Request failed (500)');
 });
