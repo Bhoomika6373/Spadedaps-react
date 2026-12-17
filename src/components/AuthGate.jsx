@@ -79,6 +79,7 @@ export default function AuthGate({ children }) {
               onSuccess={handleLogin}
               fields={[
                 ['name', 'text', 'Full Name'],
+                ['phone', 'tel', 'Phone Number'],
                 ['password', 'password', 'Password']
               ]}
             />
