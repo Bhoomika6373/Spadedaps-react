@@ -1908,3 +1908,25 @@ body.modal-open .card img {
     justify-content: flex-start;
   }
 }
+
+/* ===== Login / signup popup: scroll inside the box, keep × visible ===== */
+.modal-box {
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-box .close-btn {
+  position: sticky;
+  top: -34px;
+  display: block;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  margin: -34px -36px 0 auto;
+  font-size: 1.6rem;
+  text-align: center;
+  color: var(--gold);
+  background: var(--maroon);
+  border-radius: 50%;
+  z-index: 5;
+}
