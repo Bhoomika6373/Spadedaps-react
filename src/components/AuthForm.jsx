@@ -120,12 +120,14 @@ export default function AuthForm({ label, fields, onSuccess }) {
         setSuccess('Account created! Please login.');
 
         setTimeout(() => {
-          onSuccess();
+          onSuccess?.();
         }, 1000);
 
       } else {
         const user = users.find(
-          u => u.name.toLowerCase() === values.name.trim().toLowerCase()
+          u =>
+            u.phone === values.phone.trim() &&
+            u.name.toLowerCase() === values.name.trim().toLowerCase()
         );
 
         if (!user) {
@@ -152,7 +154,7 @@ export default function AuthForm({ label, fields, onSuccess }) {
         setSuccess('Login successful!');
 
         setTimeout(() => {
-          onSuccess(loggedInUser);
+          onSuccess?.(loggedInUser);
         }, 500);
       }
     } catch {
