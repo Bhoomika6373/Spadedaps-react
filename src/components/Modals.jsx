@@ -1,10 +1,17 @@
 
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import AuthForm from './AuthForm.jsx';
 import { useCart } from '../context/CartContext.jsx';
 
 export default function Modals() {
   const { pathname } = useLocation();
+  const navigate = useNavigate();
+
+  // After login: close the popup, then open the home page
+  const handleLogin = () => {
+    window.location.hash = '';
+    navigate('/home');
+  };
 
   const {
     cart,
@@ -28,6 +35,7 @@ export default function Modals() {
 
           <AuthForm
             label="Login"
+            onSuccess={handleLogin}
             fields={[
               ['name', 'text', 'Full Name'],
               ['phone', 'tel', 'Phone Number'],
@@ -55,6 +63,7 @@ export default function Modals() {
 
           <AuthForm
             label="Sign Up"
+            onSuccess={() => { window.location.hash = 'signin'; }}
             fields={[
               ['name', 'text', 'Full Name'],
               ['phone', 'tel', 'Phone Number'],
